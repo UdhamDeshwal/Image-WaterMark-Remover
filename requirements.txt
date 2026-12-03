@@ -1,0 +1,6 @@
+opencv-python-headless
+numpy
+easyocr
+Pillow
+gradio-client
+simple-lama-inpainting
